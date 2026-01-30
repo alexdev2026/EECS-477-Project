@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/Users/alexdev/Desktop/EECS 477/EECS-477-Project/build",
+  "command": "/usr/bin/clang++ -I\"/Users/alexdev/Desktop/EECS 477/EECS-477-Project/QuickSelectOpt/include\" -g -std=gnu++17 -arch arm64 -o CMakeFiles/quickselect_bench.dir/src/main.cpp.o -c \"/Users/alexdev/Desktop/EECS 477/EECS-477-Project/QuickSelectOpt/src/main.cpp\"",
+  "file": "/Users/alexdev/Desktop/EECS 477/EECS-477-Project/QuickSelectOpt/src/main.cpp",
+  "output": "/Users/alexdev/Desktop/EECS 477/EECS-477-Project/build/CMakeFiles/quickselect_bench.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/alexdev/Desktop/EECS 477/EECS-477-Project/build",
+  "command": "/usr/bin/clang++ -I\"/Users/alexdev/Desktop/EECS 477/EECS-477-Project/QuickSelectOpt/include\" -g -std=gnu++17 -arch arm64 -o CMakeFiles/quickselect_bench.dir/src/DataGenerator.cpp.o -c \"/Users/alexdev/Desktop/EECS 477/EECS-477-Project/QuickSelectOpt/src/DataGenerator.cpp\"",
+  "file": "/Users/alexdev/Desktop/EECS 477/EECS-477-Project/QuickSelectOpt/src/DataGenerator.cpp",
+  "output": "/Users/alexdev/Desktop/EECS 477/EECS-477-Project/build/CMakeFiles/quickselect_bench.dir/src/DataGenerator.cpp.o"
+},
+{
+  "directory": "/Users/alexdev/Desktop/EECS 477/EECS-477-Project/build",
+  "command": "/usr/bin/clang++ -I\"/Users/alexdev/Desktop/EECS 477/EECS-477-Project/QuickSelectOpt/include\" -g -std=gnu++17 -arch arm64 -o CMakeFiles/quickselect_bench.dir/src/QuickSelect.cpp.o -c \"/Users/alexdev/Desktop/EECS 477/EECS-477-Project/QuickSelectOpt/src/QuickSelect.cpp\"",
+  "file": "/Users/alexdev/Desktop/EECS 477/EECS-477-Project/QuickSelectOpt/src/QuickSelect.cpp",
+  "output": "/Users/alexdev/Desktop/EECS 477/EECS-477-Project/build/CMakeFiles/quickselect_bench.dir/src/QuickSelect.cpp.o"
+}
+]
